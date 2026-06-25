@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Админка — La Gusto</title>
+  <link rel="icon" type="image/png" href="../logo.png" />
+  <style>
+    :root{
+      --espresso:#2b1d16; --cream:#f6efe6; --card:#fffaf3;
+      --line:#e7dccd; --muted:#8a7a6a; --accent:#3f7d56; --accent-d:#2f5f41;
+      --pistachio:#cfe0b8; --danger:#b4503e; --text:#2b1d16;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+      background:var(--cream);color:var(--text)}
+    a{color:inherit}
+    /* --- логин --- */
+    .login-wrap{min-height:100vh;display:grid;place-items:center;padding:24px}
+    .login{background:var(--card);border:1px solid var(--line);border-radius:18px;
+      padding:36px;width:100%;max-width:360px;box-shadow:0 18px 50px rgba(43,29,22,.08)}
+    .login h1{font-size:22px;margin:0 0 4px}
+    .login p{margin:0 0 22px;color:var(--muted);font-size:14px}
+    label{display:block;font-size:13px;color:var(--muted);margin:0 0 6px}
+    input,select,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);
+      border-radius:10px;background:#fff;font-size:15px;font-family:inherit;color:var(--text)}
+    .field{margin-bottom:16px}
+    .btn{border:none;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:600;
+      cursor:pointer;background:var(--accent);color:#fff;transition:.15s}
+    .btn:hover{background:var(--accent-d)}
+    .btn-ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+    .btn-ghost:hover{background:#fff;color:var(--text)}
+    .btn-sm{padding:6px 12px;font-size:13px}
+    .btn-danger{background:transparent;color:var(--danger);border:1px solid var(--line)}
+    .btn-danger:hover{background:var(--danger);color:#fff;border-color:var(--danger)}
+    .err{color:var(--danger);font-size:13px;min-height:18px;margin-top:8px}
+    .hidden{display:none}
+    /* --- панель --- */
+    .top{background:var(--espresso);color:var(--cream);padding:18px 28px;
+      display:flex;align-items:center;justify-content:space-between}
+    .top .brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}
+    .top img{height:34px;border-radius:8px}
+    .wrap{max-width:1000px;margin:0 auto;padding:28px 24px 60px}
+    .tabs{display:flex;gap:8px;margin-bottom:22px}
+    .tab{padding:9px 18px;border:1px solid var(--line);background:var(--card);border-radius:999px;
+      cursor:pointer;font-size:14px;font-weight:600;color:var(--muted)}
+    .tab.active{background:var(--espresso);color:var(--cream);border-color:var(--espresso)}
+    .count{display:inline-block;min-width:20px;text-align:center;background:var(--pistachio);
+      color:var(--espresso);border-radius:999px;padding:0 7px;margin-left:6px;font-size:12px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+      margin-bottom:14px}
+    .card.done{opacity:.55}
+    .card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .card-name{font-size:17px;font-weight:700}
+    .badge{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;
+      padding:3px 9px;border-radius:999px}
+    .badge.new{background:var(--pistachio);color:var(--accent-d)}
+    .badge.done{background:#eee;color:#888}
+    .rows{margin:12px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:6px 24px}
+    .rows .r{font-size:14px}
+    .rows .k{color:var(--muted);margin-right:6px}
+    .note{margin-top:10px;font-size:14px;background:#fff;border:1px dashed var(--line);
+      border-radius:10px;padding:10px 12px;color:#5a4a3c}
+    .actions{display:flex;gap:8px;margin-top:14px}
+    .time{font-size:12px;color:var(--muted)}
+    .empty{text-align:center;color:var(--muted);padding:60px 0}
+    @media(max-width:560px){.rows{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+  <!-- ЭКРАН ВХОДА -->
+  <div id="loginScreen" class="login-wrap">
+    <form class="login" id="loginForm">
+      <h1>La Gusto · админка</h1>
+      <p>Войди, чтобы видеть брони и отклики</p>
+      <div class="field">
+        <label>Логин</label>
+        <input id="login" type="text" autocomplete="username" required />
+      </div>
+      <div class="field">
+        <label>Пароль</label>
+        <input id="password" type="password" autocomplete="current-password" required />
+      </div>
+      <button class="btn" type="submit" style="width:100%">Войти</button>
+      <div class="err" id="loginErr"></div>
+    </form>
+  </div>
+
+  <!-- ПАНЕЛЬ -->
+  <div id="panel" class="hidden">
+    <div class="top">
+      <div class="brand"><img src="../logo-white.png" alt="" onerror="this.style.display='none'"/> La Gusto · админка</div>
+      <button class="btn btn-ghost btn-sm" id="logoutBtn">Выйти</button>
+    </div>
+    <div class="wrap">
+      <div class="tabs">
+        <div class="tab active" data-tab="res">Брони столиков <span class="count" id="cntRes">0</span></div>
+        <div class="tab" data-tab="app">Отклики на вакансии <span class="count" id="cntApp">0</span></div>
+      </div>
+      <div id="list"></div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

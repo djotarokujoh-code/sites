@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Gusto — cafe como arte</title>
+  <meta name="description" content="La Gusto — кофейня с собственной обжаркой. Эспрессо, фильтр, авторская выпечка." />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="design-system/la-gusto/tokens.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="logo-pill glass">
+        <img src="logo-dark.png" alt="La Gusto — cafe como arte" />
+      </a>
+      <nav class="nav-links glass nav-pill">
+        <a href="index.html" class="is-active">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="careers.html">Вакансии</a>
+        <a href="visit.html">Как найти</a>
+      </nav>
+      <a href="visit.html" class="btn btn-pill">Забронировать</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=2000&q=85&auto=format&fit=crop"
+        alt=""
+        loading="eager"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content container">
+      <h1 class="hero-title">
+        <img class="hero-logo" src="logo-white.png" alt="La Gusto — cafe como arte" />
+        <span class="hero-est">новое место</span>
+      </h1>
+
+      <div class="hero-tagline">
+        <svg class="wave" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 20 Q 75 0, 150 20 T 300 20 T 450 20 T 600 20" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span class="hero-tagline-text">маленькая кофейня в тихом дворе</span>
+      </div>
+    </div>
+
+    <a href="#stats" class="hero-badge glass-pistachio" aria-label="Зайти в гости">
+      <span class="hero-badge-text">заходи<br/>греться<br/>в кофейню</span>
+      <span class="hero-badge-arrow">↓</span>
+    </a>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat">
+          <div class="stat-number">14<span class="stat-unit">ч</span></div>
+          <div class="stat-label">тёплого света<br/>каждый день</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">8</div>
+          <div class="stat-label">столиков<br/>у большого окна</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">∞</div>
+          <div class="stat-label">времени, чтобы<br/>остаться подольше</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">1<span class="stat-unit">плед</span></div>
+          <div class="stat-label">на каждой кушетке —<br/>можно укрыться</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="section section-dark" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow eyebrow-accent">— что у нас —</span>
+        <h2 class="section-title">Здесь хочется<br/>остаться надолго</h2>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature">
+          <div class="feature-num">01</div>
+          <h3 class="feature-title">Большие окна</h3>
+          <p>Утром солнце ложится прямо на барную стойку. Видно дворик и липу напротив.</p>
+        </article>
+
+        <article class="feature feature-accent">
+          <div class="feature-num">02</div>
+          <h3 class="feature-title">Тёплый свет</h3>
+          <p>Никаких холодных ламп. Только мягкие лампы накаливания и свечи на столах вечером.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-num">03</div>
+          <h3 class="feature-title">Тихая музыка</h3>
+          <p>Винил, утренний джаз и редкие разговоры. Тут хорошо читать и говорить шёпотом.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="section section-cream" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow eyebrow-dark">— меню —</span>
+        <h2 class="section-title section-title-dark">Маленькие<br/>радости в чашке</h2>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600&q=80&auto=format&fit=crop" alt="Эспрессо" loading="lazy" />
+            <span class="menu-card-tag">180 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 01</span>
+              <span class="eyebrow eyebrow-dark">Espresso bar</span>
+            </div>
+            <h3 class="menu-card-title">Эспрессо</h3>
+            <p class="menu-card-desc">Шоколад, орех, тёмная вишня.</p>
+            <span class="menu-card-vol">30 мл · сезонный бленд</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?w=600&q=80&auto=format&fit=crop" alt="Доппио" loading="lazy" />
+            <span class="menu-card-tag">240 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 02</span>
+              <span class="eyebrow eyebrow-dark">Espresso bar</span>
+            </div>
+            <h3 class="menu-card-title">Доппио</h3>
+            <p class="menu-card-desc">Двойной шот для тех, кому мало одного.</p>
+            <span class="menu-card-vol">60 мл · крепко</span>
+          </div>
+        </article>
+
+        <article class="menu-card menu-card-feature">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=600&q=80&auto=format&fit=crop" alt="Флэт-уайт" loading="lazy" />
+            <span class="menu-card-tag">320 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 03</span>
+              <span class="eyebrow eyebrow-dark">Хит сезона</span>
+            </div>
+            <h3 class="menu-card-title">Флэт-уайт</h3>
+            <p class="menu-card-desc">Двойной шот, цельное молоко, бархатная пенка.</p>
+            <span class="menu-card-vol">200 мл · без сахара</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&q=80&auto=format&fit=crop" alt="Капучино" loading="lazy" />
+            <span class="menu-card-tag">280 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 04</span>
+              <span class="eyebrow eyebrow-dark">Espresso bar</span>
+            </div>
+            <h3 class="menu-card-title">Капучино</h3>
+            <p class="menu-card-desc">Шот, молоко, шапка плотной воздушной пенки.</p>
+            <span class="menu-card-vol">180 мл · с корицей</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=600&q=80&auto=format&fit=crop" alt="Латте" loading="lazy" />
+            <span class="menu-card-tag">300 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 05</span>
+              <span class="eyebrow eyebrow-dark">Espresso bar</span>
+            </div>
+            <h3 class="menu-card-title">Латте</h3>
+            <p class="menu-card-desc">Молочный, нежный, тёплый. Можно с миндалём или овсом.</p>
+            <span class="menu-card-vol">300 мл · альтернатива +30</span>
+          </div>
+        </article>
+
+        <article class="menu-card menu-card-feature">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=600&q=80&auto=format&fit=crop" alt="Раф классик" loading="lazy" />
+            <span class="menu-card-tag">340 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 06</span>
+              <span class="eyebrow eyebrow-dark">Раф · хит</span>
+            </div>
+            <h3 class="menu-card-title">Раф классик</h3>
+            <p class="menu-card-desc">Эспрессо, сливки, ванильный сахар. Тот самый.</p>
+            <span class="menu-card-vol">250 мл · карамельные ноты</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=600&q=80&auto=format&fit=crop" alt="Раф фисташка" loading="lazy" />
+            <span class="menu-card-tag">380 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 07</span>
+              <span class="eyebrow eyebrow-dark">Раф</span>
+            </div>
+            <h3 class="menu-card-title">Раф фисташка</h3>
+            <p class="menu-card-desc">Эспрессо, сливки, фисташковая паста, щепотка соли.</p>
+            <span class="menu-card-vol">250 мл · сезонный</span>
+          </div>
+        </article>
+
+        <article class="menu-card menu-card-feature">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=600&q=80&auto=format&fit=crop" alt="Матча латте" loading="lazy" />
+            <span class="menu-card-tag">360 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 09</span>
+              <span class="eyebrow eyebrow-dark">Без кофе</span>
+            </div>
+            <h3 class="menu-card-title">Матча латте</h3>
+            <p class="menu-card-desc">Японская церемониальная матча, цельное молоко, мёд.</p>
+            <span class="menu-card-vol">300 мл · фисташковый цвет</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80&auto=format&fit=crop" alt="Тирамису" loading="lazy" />
+            <span class="menu-card-tag">390 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 10</span>
+              <span class="eyebrow eyebrow-dark">Pastries</span>
+            </div>
+            <h3 class="menu-card-title">Тирамису</h3>
+            <p class="menu-card-desc">Кофейный бисквит, нежный маскарпоне, какао сверху.</p>
+            <span class="menu-card-vol">180 г · в стеклянной банке</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&q=80&auto=format&fit=crop" alt="Шоколадный фондан" loading="lazy" />
+            <span class="menu-card-tag">420 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 11</span>
+              <span class="eyebrow eyebrow-dark">Pastries</span>
+            </div>
+            <h3 class="menu-card-title">Шоколадный фондан</h3>
+            <p class="menu-card-desc">Тёплый, с жидкой сердцевиной и шариком пломбира.</p>
+            <span class="menu-card-vol">160 г · подаём горячим</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80&auto=format&fit=crop" alt="Круассан с миндалём" loading="lazy" />
+            <span class="menu-card-tag">280 ₽</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <span class="menu-card-num">№ 12</span>
+              <span class="eyebrow eyebrow-dark">Pastries</span>
+            </div>
+            <h3 class="menu-card-title">Круассан миндаль</h3>
+            <p class="menu-card-desc">Слоёное тесто, миндальный крем, сахарная пудра.</p>
+            <span class="menu-card-vol">90 г · печём с 7 утра</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about-section" id="about">
+    <div class="about-bg">
+      <img src="https://images.unsplash.com/photo-1442975631115-c4f7b05b8a2c?w=1800&q=85&auto=format&fit=crop" alt="" loading="lazy" />
+      <div class="about-overlay"></div>
+    </div>
+    <div class="container about-content">
+      <div class="about-text">
+        <span class="eyebrow eyebrow-accent">— о месте —</span>
+        <h2 class="section-title">Маленькая<br/>кофейня<br/>во дворе</h2>
+        <p>
+          Мы только открылись. Кирпичная стена, тёплый свет, мягкие кушетки у окна —
+          и аромат свежей выпечки с самого утра.
+        </p>
+        <p>
+          Тут можно сидеть долго и тихо. С книжкой, с ноутбуком, или просто наедине с
+          чашкой и липой за окном. Никто не торопит.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VISIT ===== -->
+  <section class="section visit-section" id="visit">
+    <div class="container visit-grid">
+      <div>
+        <span class="eyebrow eyebrow-accent">— как нас найти —</span>
+        <h2 class="section-title">Просто<br/>загляни</h2>
+        <p class="visit-lead">За скрипучей деревянной дверью во дворе. Тёплый свет в окне видно издалека.</p>
+      </div>
+      <div class="visit-info">
+        <div class="visit-row">
+          <span class="visit-label">Адрес</span>
+          <span class="visit-value">Москва, Цветной бул., 25, стр. 1<br/>1-й этаж, вход со двора</span>
+        </div>
+        <div class="visit-row">
+          <span class="visit-label">Часы</span>
+          <span class="visit-value">
+            Ежедневно<br/>
+            8:00 — 23:00
+          </span>
+        </div>
+        <div class="visit-row">
+          <span class="visit-label">Связь</span>
+          <span class="visit-value">
+            <a href="mailto:hi@lagusto.cafe">hi@lagusto.cafe</a>
+          </span>
+        </div>
+        <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-accent">Открыть на карте →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-pill glass">
+          <img src="logo-dark.png" alt="La Gusto" />
+        </span>
+        <p class="footer-tagline">cafe como arte</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="careers.html">Вакансии</a>
+        <a href="visit.html">Как найти</a>
+      </div>
+      <div class="footer-meta">
+        <p>© 2026 La Gusto</p>
+        <p>Цветной бул., 25, стр. 1 · Москва</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
